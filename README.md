@@ -39,7 +39,7 @@ Knitting creates an HTML report and a folder called `outputs` containing:
 
 ## Data availability
 
-The dataset is **not included** in this repository because it contains patient-level information. It is available from the corresponding author on reasonable request, subject to approval by the participating hospitals.
+The dataset is **not included** in this repository because it contains patient-level information. It is available from the corresponding author on reasonable request, subject to approval by the participating hospitals. However, Table S1 guides on the data used.
 
 ## Ethics
 
