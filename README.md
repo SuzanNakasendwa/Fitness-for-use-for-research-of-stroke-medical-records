@@ -28,7 +28,7 @@ Knitting creates an HTML report and a folder called `outputs` containing:
 | File | Contents |
 |---|---|
 | `completeness_tables.xlsx` | Data checks, item completeness (Table S1), record score and fitness for use (Table 3), findings charted only when present, and the data behind Figure 3 |
-| `Fig2p.png` | Completeness by item and hospital |
+| `Fig2.png` | Completeness by item and hospital |
 | `Fig3.png` | Completeness by hospital and year of admission |
 
 ## Definitions
