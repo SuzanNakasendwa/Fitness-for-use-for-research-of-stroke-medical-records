@@ -9,13 +9,6 @@ R code for the manuscript:
 
 We reviewed 1,214 inpatient records of CT-confirmed stroke patients admitted to five tertiary hospitals in Uganda between January 2023 and December 2025. The code measures how completely each item was documented and how many records contain everything needed for six common research uses.
 
-## Files
-
-| File | Description |
-|---|---|
-| `Additional_file_2_stroke_records_analysis.Rmd` | Data quality checks and completeness analysis, step by step |
-| `README.md` | This file |
-
 ## How to run the analysis
 
 1. Install [R](https://cran.r-project.org) (version 4.6.2 was used) and [RStudio](https://posit.co/download/rstudio-desktop/).
